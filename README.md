@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="assets/banner.png" alt="Forgetless - never forget what matters in your LLM context" />
+</p>
+
+<p align="center">
   <img src="assets/forgetless.svg" alt="Forgetless" width="80" />
 </p>
 
