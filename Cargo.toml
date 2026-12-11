@@ -1,6 +1,6 @@
 [package]
 name = "forgetless"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2021"
 authors = ["Berke (pzzaworks)"]
 description = "Context optimization for LLMs: ranks, chunks and compresses prompts, files, PDFs, images and code into a context block that fits your token budget"
