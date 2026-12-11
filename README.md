@@ -155,7 +155,7 @@ Look elsewhere when:
 
 ## Comparison
 
-From each project's own repository and docs, checked 2026-12-11. Details and sources: [Forgetless vs LLMLingua, Headroom and RTK](https://forgetless.org/docs/forgetless-vs-alternatives).
+Details: [Forgetless vs LLMLingua, Headroom and RTK](https://forgetless.org/docs/forgetless-vs-alternatives).
 
 Only the rows where Forgetless has the advantage are listed.
 
