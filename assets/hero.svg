@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">Forgetless: a 48-page PDF of 22,349 tokens becomes a 3,844-token context block</title>
+  <desc id="desc">One measured run of examples/budget_report.rs with forgetless 0.1.3: the NIST AI RMF 1.0 PDF, 22,349 cl100k_base tokens, fitted to a 4,000-token budget with a query. Forgetless kept 4 of 26 chunks verbatim, 3,844 tokens, 82.8% fewer.</desc>
+  <style>
+    .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .mono { font-family: SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  </style>
+  <rect width="1280" height="640" fill="#05060a"/>
+
+  <!-- Brand mark and wordmark -->
+  <g transform="translate(64 34) scale(0.0407)">
+    <g transform="matrix(1.306522,0,0,1.306522,-155.838628,-166.770413)">
+      <path d="M787.532,938.826L425.298,930.22L423.857,825.235L243.322,818.647L219.673,642.033L134.986,613.404L223.263,467.378L218.129,374.354L269.717,238.211L406.301,154.921L616.957,149.322L817.091,274.547L881.834,474.012L853.642,601.03L760.333,703.547L750.582,853.827L787.532,938.826Z" fill="#eb4826"/>
+      <path d="M616,252L444,342L519,519L713,435L616,252Z" fill="#ffffff"/>
+    </g>
+  </g>
+  <text x="116" y="65" class="sans" font-size="22" font-weight="600" letter-spacing="2" fill="#ffffff">FORGETLESS</text>
+
+  <text x="64" y="146" class="sans" font-size="42" font-weight="500" fill="#ffffff">Never forget what matters in your LLM context.</text>
+  <text x="64" y="188" class="sans" font-size="20" fill="#b9b9ba">One measured run: a 48-page PDF fitted to a 4,000-token budget with a question.</text>
+
+  <!-- Input -->
+  <rect x="64.5" y="230.5" width="470" height="330" fill="#0d0e11" stroke="#232427"/>
+  <text x="96" y="272" class="mono" font-size="14" letter-spacing="2" fill="#87888a">INPUT</text>
+  <text x="96" y="312" class="mono" font-size="26" fill="#ffffff">nist.ai.100-1.pdf</text>
+  <text x="96" y="343" class="sans" font-size="17" fill="#b9b9ba">NIST AI RMF 1.0, 48-page PDF</text>
+  <text x="96" y="440" class="sans" font-size="76" font-weight="600" fill="#ffffff">22,349</text>
+  <text x="96" y="474" class="sans" font-size="20" fill="#b9b9ba">tokens</text>
+  <rect x="96" y="508" width="406" height="14" fill="#4b4c4f"/>
+
+  <!-- Arrow -->
+  <text x="640" y="362" class="sans" font-size="34" font-weight="600" fill="#eb4826" text-anchor="middle">82.8%</text>
+  <text x="640" y="386" class="sans" font-size="15" fill="#b9b9ba" text-anchor="middle">fewer tokens</text>
+  <line x1="558" y1="410" x2="712" y2="410" stroke="#eb4826" stroke-width="3"/>
+  <path d="M722 410 L706 400 L706 420 Z" fill="#eb4826"/>
+  <text x="640" y="442" class="sans" font-size="15" fill="#87888a" text-anchor="middle">4,000-token budget</text>
+  <text x="640" y="464" class="sans" font-size="15" fill="#87888a" text-anchor="middle">+ query</text>
+
+  <!-- Output -->
+  <rect x="745.5" y="230.5" width="470" height="330" fill="#0d0e11" stroke="#eb4826"/>
+  <text x="777" y="272" class="mono" font-size="14" letter-spacing="2" fill="#87888a">OUTPUT</text>
+  <text x="777" y="312" class="mono" font-size="26" fill="#ffffff">context block</text>
+  <text x="777" y="343" class="sans" font-size="17" fill="#b9b9ba">4 of 26 chunks kept, verbatim</text>
+  <text x="777" y="440" class="sans" font-size="76" font-weight="600" fill="#eb4826">3,844</text>
+  <text x="777" y="474" class="sans" font-size="20" fill="#b9b9ba">tokens</text>
+  <!-- Bar lengths are to scale: 406 px for 22,349 tokens, 70 px for 3,844. -->
+  <rect x="777" y="508" width="406" height="14" fill="#1e1f23"/>
+  <rect x="777" y="508" width="70" height="14" fill="#eb4826"/>
+
+  <text x="64" y="598" class="mono" font-size="14" fill="#87888a">Query: "What are the four functions of the AI RMF Core and what does each one do?"</text>
+  <text x="64" y="621" class="mono" font-size="14" fill="#87888a">cl100k_base tokens. forgetless 0.1.3, examples/budget_report.rs, CPU only.</text>
+</svg>
