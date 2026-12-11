@@ -23,6 +23,10 @@
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a>
 </p>
 
+[![Forgetless demo: 17 docs pages fitted into a 4,000-token budget](assets/forgetless-demo.gif)](https://youtu.be/i2UJfil-LfY)
+
+[Watch the full 4K demo on YouTube](https://youtu.be/i2UJfil-LfY) (31 seconds).
+
 <p align="center">
   <img src="assets/hero.svg" alt="A 48-page NIST PDF of 22,349 tokens fitted to a 4,000-token budget with a query: Forgetless keeps 4 of 26 chunks verbatim, 3,844 tokens, 82.8% fewer" />
 </p>
@@ -153,16 +157,18 @@ Look elsewhere when:
 
 From each project's own repository and docs, checked 2026-12-11. Details and sources: [Forgetless vs LLMLingua, Headroom and RTK](https://forgetless.org/docs/forgetless-vs-alternatives).
 
+Each cell is marked against the other tools in its row: ✓ better, ~ partly or with a catch, – worse. Matching marks mean the same; unmarked cells describe without ranking.
+
 | | Forgetless | [LLMLingua](https://github.com/microsoft/LLMLingua) | [Headroom](https://github.com/headroomlabs-ai/headroom) | [RTK](https://github.com/rtk-ai/rtk) |
 | --- | --- | --- | --- | --- |
 | Language / runtime | Rust crate | Python 3.8+ | Python 3.11+ with a Rust core | Rust binary |
-| In-process Rust library | Yes | No | Not documented | No ("an application, not a library API") |
-| HTTP server | Yes (`forgetless-server`) | No | Yes (LLM API proxy) | Optional `rtk-proxy` daemon |
-| MCP server | Yes (`forgetless-mcp`) | No | Yes | No |
-| Inputs | Text, code, Markdown, PDF, images, bytes | Text prompts, context lists, JSON | Messages, tool output, logs, JSON, RAG chunks, files, code, images | Shell command output |
-| Query-aware filtering | Yes (embeddings) | Yes (LongLLMLingua) | Yes (BM25 / embeddings) | No, per-command filters |
-| GPU | Not needed; optional for local SmolLM2/SmolVLM | Optional (CUDA default, CPU, MPS) | Optional (CPU default) | Not stated |
-| License | MIT | MIT | Apache-2.0 | Apache-2.0 CLI, BUSL-1.1 engine and proxy |
+| In-process Rust library | ✓ Yes | – No | – Not documented | – No ("an application, not a library API") |
+| HTTP server | ✓ Yes (`forgetless-server`) | – No | ✓ Yes (LLM API proxy) | ✓ Optional `rtk-proxy` daemon |
+| MCP server | ✓ Yes (`forgetless-mcp`) | – No | ✓ Yes | – No |
+| Inputs | ✓ Text, code, Markdown, PDF, images, bytes | – Text prompts, context lists, JSON | ✓ Messages, tool output, logs, JSON, RAG chunks, files, code, images | – Shell command output |
+| Query-aware filtering | ✓ Yes (embeddings) | ✓ Yes (LongLLMLingua) | ✓ Yes (BM25 / embeddings) | – No, per-command filters |
+| GPU | ✓ Not needed; optional for local SmolLM2/SmolVLM | ~ Optional (CUDA default, CPU, MPS) | ✓ Optional (CPU default) | Not stated |
+| License | ✓ MIT | ✓ MIT | ✓ Apache-2.0 | ~ Apache-2.0 CLI, BUSL-1.1 engine and proxy |
 
 ## Documentation
 

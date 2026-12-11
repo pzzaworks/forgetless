@@ -11,7 +11,7 @@ keywords = ["llm", "context-window", "rag", "embeddings", "tokens"]
 categories = ["text-processing", "compression", "algorithms"]
 readme = "README.md"
 # The README images are rendered from the repository, not shipped in the crate.
-exclude = ["assets/banner.png", "assets/hero.svg", "assets/social-preview.png"]
+exclude = ["assets/banner.png", "assets/forgetless-demo.gif", "assets/hero.svg", "assets/social-preview.png"]
 
 [dependencies]
 # Serialization
