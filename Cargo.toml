@@ -7,6 +7,7 @@ description = "Context optimization for LLMs: ranks, chunks and compresses promp
 license = "MIT"
 repository = "https://github.com/pzzaworks/forgetless"
 homepage = "https://forgetless.org"
+documentation = "https://forgetless.org/docs"
 keywords = ["llm", "context-window", "rag", "embeddings", "tokens"]
 categories = ["text-processing", "compression", "algorithms"]
 readme = "README.md"

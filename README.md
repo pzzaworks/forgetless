@@ -170,8 +170,8 @@ Only the rows where Forgetless has the advantage are listed.
 ## Documentation
 
 For detailed documentation and examples, visit:
-- [Getting Started](https://forgetless.org/getting-started)
-- [API Reference](https://forgetless.org/api)
+- [Getting Started](https://forgetless.org/docs/getting-started)
+- [API Reference](https://forgetless.org/docs/api)
 
 ## Contributing
 
