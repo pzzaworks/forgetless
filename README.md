@@ -155,7 +155,7 @@ cargo install forgetless --features server
 forgetless-server
 ```
 
-The server listens on port 8080 on all interfaces (`0.0.0.0`); set `FORGETLESS_PORT` to change the port. It has no authentication and allows any CORS origin, so run it on localhost or a trusted network.
+The server listens on `127.0.0.1:8080` by default. Set `FORGETLESS_PORT` to change the port and `FORGETLESS_HOST` to bind another address (for example `0.0.0.0` inside a container). It has no authentication and allows any CORS origin, so only expose it on a trusted network.
 
 - `GET /health` - health check.
 - `POST /` - optimize a context, sent as `multipart/form-data`:

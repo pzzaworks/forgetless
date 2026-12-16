@@ -7,7 +7,7 @@
 
 #![cfg(feature = "server")]
 
-use std::io::{self, Read, Write};
+use std::io::{self, BufRead, Read, Write};
 use std::net::{TcpListener, TcpStream};
 use std::process::{Child, Command, Stdio};
 use std::thread;
@@ -109,6 +109,44 @@ fn test_health_endpoint() {
     let (status, body) = request(server.port, "GET", "/health", None).unwrap();
     assert_eq!(status, 200);
     assert_eq!(body, "ok");
+}
+
+#[test]
+fn test_binds_to_loopback_by_default() {
+    let port = free_port();
+    let mut process = Command::new(env!("CARGO_BIN_EXE_forgetless-server"))
+        .env("FORGETLESS_PORT", port.to_string())
+        .env_remove("FORGETLESS_HOST")
+        .stdout(Stdio::piped())
+        .stderr(Stdio::null())
+        .spawn()
+        .expect("failed to start forgetless-server");
+
+    // The first stdout line announces the bound address.
+    let mut line = String::new();
+    let read =
+        io::BufReader::new(process.stdout.take().expect("stdout is piped")).read_line(&mut line);
+    let _ = process.kill();
+    let _ = process.wait();
+
+    read.expect("failed to read server output");
+    assert_eq!(
+        line.trim(),
+        format!("forgetless server listening on http://127.0.0.1:{port}")
+    );
+}
+
+#[test]
+fn test_invalid_host_fails_to_start() {
+    let status = Command::new(env!("CARGO_BIN_EXE_forgetless-server"))
+        .env("FORGETLESS_PORT", free_port().to_string())
+        .env("FORGETLESS_HOST", "not-an-ip")
+        .stdout(Stdio::null())
+        .stderr(Stdio::null())
+        .status()
+        .expect("failed to run forgetless-server");
+
+    assert!(!status.success());
 }
 
 #[test]
