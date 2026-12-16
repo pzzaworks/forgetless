@@ -55,6 +55,11 @@ base64 = "0.22"
 
 # Local LLM for intelligent scoring (mistral.rs)
 mistralrs = "0.7"
+# Not used directly. mistralrs-core 0.7 accepts toktrie_hf_tokenizers ^1.2 but is
+# built against tokenizers 0.21, while toktrie_hf_tokenizers 1.10+ moved to
+# tokenizers 0.23, so a fresh resolve fails with mismatched Tokenizer types.
+# Capping the version here keeps the whole graph on tokenizers 0.21.
+toktrie_hf_tokenizers = ">=1.2, <1.10"
 
 # HTTP Server (optional)
 axum = { version = "0.8", features = ["multipart"], optional = true }
