@@ -275,8 +275,9 @@ Run the servers from source with `cargo run --features server --bin forgetless-s
 
 - Questions, ideas and show-and-tell: [GitHub Discussions](https://github.com/pzzaworks/forgetless/discussions)
 - Bugs and feature requests: [GitHub Issues](https://github.com/pzzaworks/forgetless/issues)
+- Security vulnerabilities: report privately through [GitHub's vulnerability reporting](https://github.com/pzzaworks/forgetless/security/advisories/new), never in public issues
 
-Pull requests are welcome. Fork the repository, create a branch, run `cargo test` (and the feature-gated tests above when you touch the servers), and open a pull request against `main`. For larger changes, open a discussion first.
+Pull requests are welcome. Read the [contributing guide](https://github.com/pzzaworks/.github/blob/main/CONTRIBUTING.md), then fork the repository, create a branch, run `cargo test` (and the feature-gated tests above when you touch the servers), and open a pull request against `main`. For larger changes, open a discussion first.
 
 ## License
 
