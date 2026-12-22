@@ -18,7 +18,7 @@
   <a href="https://crates.io/crates/forgetless"><img src="https://img.shields.io/crates/v/forgetless.svg" alt="Crates.io" /></a>
   <a href="https://crates.io/crates/forgetless"><img src="https://img.shields.io/crates/d/forgetless.svg" alt="Crates.io downloads" /></a>
   <a href="https://docs.rs/forgetless"><img src="https://img.shields.io/docsrs/forgetless" alt="docs.rs" /></a>
-  <a href="https://forgetless.org/docs"><img src="https://img.shields.io/badge/docs-forgetless.org-blue" alt="Documentation" /></a>
+  <a href="https://forgetless.pzza.works/docs"><img src="https://img.shields.io/badge/docs-forgetless.pzza.works-blue" alt="Documentation" /></a>
   <a href="https://github.com/pzzaworks/forgetless/discussions"><img src="https://img.shields.io/github/discussions/pzzaworks/forgetless" alt="GitHub Discussions" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a>
 </p>
@@ -220,7 +220,7 @@ Measured with [`examples/budget_report.rs`](examples/budget_report.rs) on public
 | [OpenAssistant oasst2](https://huggingface.co/datasets/OpenAssistant/oasst2) chat log, 39 sessions | 23,257 | 3,863 | 83.4% | 5 of 22 |
 | [SmolVLM paper](https://arxiv.org/abs/2504.05299) PDF + 28 figure PNGs | 22,514 | 3,920 | 82.6% | 17 of 49 |
 
-The ratio follows the budget you set: Forgetless keeps whole chunks until the budget is nearly full. What it does not measure yet is whether an LLM answers as well from the smaller context; no accuracy results are published. Timings, hardware, the other budgets and the exact download commands are on the [benchmarks page](https://forgetless.org/docs/benchmarks).
+The ratio follows the budget you set: Forgetless keeps whole chunks until the budget is nearly full. What it does not measure yet is whether an LLM answers as well from the smaller context; no accuracy results are published. Timings, hardware, the other budgets and the exact download commands are on the [benchmarks page](https://forgetless.pzza.works/docs/benchmarks).
 
 ## When to use it
 
@@ -236,7 +236,7 @@ Look elsewhere when:
 
 ## Comparison
 
-Details: [Forgetless vs LLMLingua, Headroom and RTK](https://forgetless.org/docs/forgetless-vs-alternatives).
+Details: [Forgetless vs LLMLingua, Headroom and RTK](https://forgetless.pzza.works/docs/forgetless-vs-alternatives).
 
 Only the rows where Forgetless has the advantage are listed.
 
@@ -250,9 +250,9 @@ Only the rows where Forgetless has the advantage are listed.
 
 ## Documentation
 
-- [Getting started](https://forgetless.org/docs/getting-started)
-- [API reference](https://forgetless.org/docs/api)
-- [Benchmarks](https://forgetless.org/docs/benchmarks)
+- [Getting started](https://forgetless.pzza.works/docs/getting-started)
+- [API reference](https://forgetless.pzza.works/docs/api)
+- [Benchmarks](https://forgetless.pzza.works/docs/benchmarks)
 - [Rust API docs on docs.rs](https://docs.rs/forgetless)
 
 ## Development
